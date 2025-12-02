@@ -23,7 +23,10 @@ for page in range(1 , 6):
         books.append([title, price, availability, rating, link])
    
 df = pd.DataFrame(books, columns=["Title", "Price (£)", "Availability", "Rating", "Product Link"])
-df.to_csv("books.csv", index=False)
+#df.to_csv("books.csv", index=False)
 
+writePath = r'Web_Scraping\data.txt'
 
-
+with open(writePath, 'w', encoding='utf-8') as f:
+    for row in df.itertuples(index=False):
+        f.write(" | ".join(map(str, row)) + "\n")
