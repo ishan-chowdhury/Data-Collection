@@ -1,0 +1,5 @@
+id,name,category,price,stock,rating
+101,Wireless Mouse,Electronics,499.99,24,"{'average': 4.3, 'reviews': 120}"
+102,Bluetooth Headphones,Electronics,2299.5,15,"{'average': 4.6, 'reviews': 340}"
+103,Sports Water Bottle,Sports,299.0,50,"{'average': 4.1, 'reviews': 89}"
+104,Notebook,Stationery,49.99,100,"{'average': 4.0, 'reviews': 40}"

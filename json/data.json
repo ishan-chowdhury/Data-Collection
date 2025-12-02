@@ -1,0 +1,46 @@
+[
+  {
+    "id": 101,
+    "name": "Wireless Mouse",
+    "category": "Electronics",
+    "price": 499.99,
+    "stock": 24,
+    "rating": {
+      "average": 4.3,
+      "reviews": 120
+    }
+  },
+  {
+    "id": 102,
+    "name": "Bluetooth Headphones",
+    "category": "Electronics",
+    "price": 2299.50,
+    "stock": 15,
+    "rating": {
+      "average": 4.6,
+      "reviews": 340
+    }
+  },
+  {
+    "id": 103,
+    "name": "Sports Water Bottle",
+    "category": "Sports",
+    "price": 299.00,
+    "stock": 50,
+    "rating": {
+      "average": 4.1,
+      "reviews": 89
+    }
+  },
+  {
+    "id": 104,
+    "name": "Notebook",
+    "category": "Stationery",
+    "price": 49.99,
+    "stock": 100,
+    "rating": {
+      "average": 4.0,
+      "reviews": 40
+    }
+  }
+]
